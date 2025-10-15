@@ -1,0 +1,18 @@
+# Node modules
+frontend/node_modules/
+
+# React build
+frontend/build/
+
+# Python cache and virtual env
+backend/__pycache__/
+backend/venv/
+*.pyc
+
+# Env files
+.env
+
+# Large files (like datasets)
+
+# Logs
+*.log
